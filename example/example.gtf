@@ -1,0 +1,12 @@
+##description: synthetic example, not real annotation
+chr1	ex	gene	1000	3000	.	+	.	gene_id "ENSG00000000001"; gene_name "AAA"; gene_biotype "protein_coding";
+chr1	ex	exon	1000	1199	.	+	.	ref_gene_id "DECOY_SHOULD_NOT_WIN"; gene_id "ENSG00000000001"; transcript_id "T1"; gene_name "AAA";
+chr1	ex	exon	2000	2299	.	+	.	ref_gene_id "DECOY_SHOULD_NOT_WIN"; gene_id "ENSG00000000001"; transcript_id "T1"; gene_name "AAA";
+chr1	ex	exon	1000	1099	.	+	.	ref_gene_id "DECOY_SHOULD_NOT_WIN"; gene_id "ENSG00000000001"; transcript_id "T2"; gene_name "AAA";
+chr1	ex	exon	2100	2499	.	+	.	ref_gene_id "DECOY_SHOULD_NOT_WIN"; gene_id "ENSG00000000001"; transcript_id "T2"; gene_name "AAA";
+chr2	ex	gene	5000	6000	.	-	.	gene_id "ENSG00000000002"; gene_name "BBB"; gene_biotype "protein_coding";
+chr2	ex	exon	5000	5999	.	-	.	ref_gene_id "DECOY_SHOULD_NOT_WIN"; gene_id "ENSG00000000002"; transcript_id "T3"; gene_name "BBB";
+chr3	ex	gene	7000	7500	.	+	.	gene_id "ENSG00000000003"; gene_name "CCC"; gene_biotype "lncRNA";
+chr3	ex	exon	7000	7499	.	+	.	ref_gene_id "DECOY_SHOULD_NOT_WIN"; gene_id "ENSG00000000003"; transcript_id "T4"; gene_name "CCC";
+chr4	ex	gene	9000	9400	.	+	.	gene_id "ENSG00000000004"; gene_name "DDD"; gene_biotype "protein_coding";
+chr4	ex	exon	9000	9199	.	+	.	ref_gene_id "DECOY_SHOULD_NOT_WIN"; gene_id "ENSG00000000004"; transcript_id "T5"; gene_name "DDD";

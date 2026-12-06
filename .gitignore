@@ -1,0 +1,21 @@
+# Derived outputs -- regenerate with R/run_convert.R
+example/gene_lengths.tsv
+*_tpm.tsv
+*_TPM.tsv
+output/
+# R
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+# Positron / RStudio notebook scratch files
+.vdoc.*
+# Never commit expression data
+*.gct
+*.cls
+*.rds
+*.RData
+*.h5ad
+*.loom
+*.bam
+*.vcf.gz
